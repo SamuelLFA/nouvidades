@@ -1,5 +1,5 @@
 export const metadata = {
-  title: 'Te amo Daiana',
+  title: 'Batatinha',
 };
 
 export default function RootLayout({ children }) {
