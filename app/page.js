@@ -6,7 +6,7 @@ async function getPublishedPostsCount() {
   try {
     const response = await fetch(
       'https://www.tabnews.com.br/api/v1/contents?strategy=new&page=1&per_page=1',
-      { cache: 'no-store' }
+      { cache: 'no-store' },
     );
 
     if (!response.ok) {
