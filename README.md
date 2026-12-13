@@ -1,3 +1,3 @@
 # nouvidades
 
-Implementação do https://tabnews.com.br utiizando IA
+Implementação do https://tabnews.com.br utilizando IA
