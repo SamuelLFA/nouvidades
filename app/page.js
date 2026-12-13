@@ -40,7 +40,7 @@ export default async function Page() {
     >
       <PageConfetti />
       <div>
-        <p>Work in progress.</p>
+        <p>Maintenance in progress.</p>
         <p>
           Total published posts on TabNews:{' '}
           {totalPosts !== null ? totalPosts : 'Unavailable'}
